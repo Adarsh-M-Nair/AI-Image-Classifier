@@ -1,0 +1,98 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+my_classifier_env/  # This is crucial for your specific project
+.conda/
+.direnv/
+.micromamba/
+.rye/
+.venv/
+.virtualenvs/
+
+# PyInstaller
+# Usually contains the result of pyinstaller builds
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+pip-record.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Pyre type checker
+.pyre/
+
+# VS Code / PyCharm IDE settings
+.vscode/
+.idea/
+
+# Mac OS & Windows OS metadata
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+.flaskenv
+
+# Local test databases
+*.sqlite3
+*.db
+
+# Streamlit specific
+.streamlit/local_config.toml # Local Streamlit config, often contains sensitive info
+
+# Data files (if not part of the source code)
+*.csv
+*.json
+*.txt
+*.log
+*.pkl
+*.bin
+*.npy
+*.npz
+*.hdf5
+*.h5 # Often for Keras/TensorFlow models - if you download large models, you might want to ignore them and download them programmatically.
